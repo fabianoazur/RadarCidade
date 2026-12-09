@@ -1,2 +1,18 @@
-# RadarCidade
-O Radar Cidade permite que moradores registrem problemas urbanos, como buracos e falhas na iluminação, com foto e localização. A prefeitura pode consultar as ocorrências no mapa para identificar as áreas mais afetadas e priorizar o atendimento.
+# Radar Cidade
+
+O Radar Cidade é um aplicativo Android que permite aos moradores registrar problemas urbanos, como buracos nas ruas e falhas na iluminação pública, com foto e localização. As prefeituras podem consultar as ocorrências no mapa, identificar as regiões com mais registros e usar essas informações para priorizar o atendimento.
+
+## Recursos
+
+- Registro de ocorrências pelo celular, com opção de anexar fotos.
+- Rascunhos locais para continuar um registro depois.
+- Mapa de ocorrências com filtros e visualização por mapa de calor.
+
+## Material para prefeituras
+
+- [Folder de apresentação em HTML](folder-prefeituras.html)
+- [Capturas de tela do aplicativo](screenshots/)
+
+## Desenvolvimento
+
+O aplicativo é escrito em Java, usa MapLibre para exibir o mapa e requer Android 7.0 (API 24) ou superior. Para trabalhar no projeto, abra a pasta raiz no Android Studio e sincronize o Gradle.
