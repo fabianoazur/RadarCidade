@@ -11,7 +11,7 @@ O Radar Cidade é um aplicativo Android que permite aos moradores registrar prob
 ## Material para prefeituras
 
 radaecidade.api.br<br>
-https://play.google.com/store/apps/details?id=br.com.grupoazur.radarcidade2 
+https://play.google.com/store/apps/details?id=br.com.grupoazur.radarcidade2 <br>
 usuario e senha admi admin 
 
 ## Desenvolvimento
